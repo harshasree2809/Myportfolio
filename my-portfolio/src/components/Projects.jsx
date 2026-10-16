@@ -7,7 +7,7 @@ const projectsList = [
     tags: ["MongoDB", "Express.js", "React.js", "Node.js", "Cloudinary", "PDF.js"],
     icon: "bi-book-half",
     links: {
-      demo: "https://harsrieditions.example.com", // Placeholder live demo
+      demo: "https://har-sree-editions.vercel.app/",
       github: "https://github.com/harshasree2809/HarSri-Editions"
     }
   },
