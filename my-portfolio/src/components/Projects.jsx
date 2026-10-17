@@ -9,6 +9,7 @@ const projectsList = [
     links: {
       demo: "https://har-sree-editions.vercel.app/",
       github: "https://github.com/harshasree2809/HarSri-Editions"
+      
     }
   },
   {
